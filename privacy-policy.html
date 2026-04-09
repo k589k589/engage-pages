@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engage — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0A0A0A; color: #E0E0E0; line-height: 1.7; }
+        .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+        h1 { color: #FF5E00; font-size: 28px; margin-bottom: 8px; }
+        .subtitle { color: #A0A0A0; font-size: 14px; margin-bottom: 40px; }
+        h2 { color: #FFFFFF; font-size: 18px; margin-top: 32px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        p, li { font-size: 15px; color: #B0B0B0; margin-bottom: 8px; }
+        ul { padding-left: 20px; margin-bottom: 16px; }
+        li { margin-bottom: 6px; }
+        a { color: #FF5E00; text-decoration: none; }
+        .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 13px; color: #666; }
+        .lang-switch { text-align: right; margin-bottom: 24px; }
+        .lang-switch a { font-size: 13px; padding: 6px 12px; border: 1px solid #FF5E00; border-radius: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switch"><a href="#en" onclick="toggleLang()">English</a></div>
+
+        <!-- Chinese Version -->
+        <div id="zh">
+            <h1>隱私權政策</h1>
+            <p class="subtitle">Engage — Social Wellness App<br>最後更新日期：2026 年 3 月 31 日</p>
+
+            <h2>資料收集</h2>
+            <p>Engage 收集以下資料以提供核心功能：</p>
+            <ul>
+                <li><strong>帳號資料：</strong>使用者名稱、顯示名稱、個人簡介、大頭貼</li>
+                <li><strong>位置資料：</strong>用於顯示附近活動與預填活動地點（僅在使用時取用）</li>
+                <li><strong>相機與麥克風：</strong>用於拍攝「即時生活」照片/影片與語音訊息</li>
+                <li><strong>照片圖庫：</strong>用於選擇個人頭像、貼文圖片與俱樂部圖片</li>
+                <li><strong>推播通知 Token：</strong>用於傳送通知</li>
+            </ul>
+
+            <h2>資料使用方式</h2>
+            <ul>
+                <li>帳號資料用於建立個人檔案，讓其他使用者能找到你</li>
+                <li>位置資料僅用於活動搜尋，不會持續追蹤</li>
+                <li>媒體檔案儲存於 Supabase Storage，受加密保護</li>
+                <li>AI 摘要使用 Apple Intelligence，完全在裝置上運行</li>
+            </ul>
+
+            <h2>第三方服務</h2>
+            <ul>
+                <li><strong>Supabase：</strong>提供後端資料庫、身分驗證與檔案儲存服務</li>
+                <li><strong>Apple Push Notification Service：</strong>推播通知</li>
+                <li><strong>Apple FoundationModels：</strong>裝置端 AI 摘要（資料不離開裝置）</li>
+            </ul>
+            <p>我們不會將你的個人資料出售或分享給廣告商。</p>
+
+            <h2>資料儲存與安全</h2>
+            <ul>
+                <li>所有網路傳輸皆使用 TLS 加密</li>
+                <li>資料庫存取受 Row Level Security 保護</li>
+                <li>密碼經過雜湊處理，我們無法讀取你的密碼</li>
+                <li>私人媒體檔案使用有時效性的簽章網址存取</li>
+            </ul>
+
+            <h2>你的權利</h2>
+            <p>依據個人資料保護法，你有權：</p>
+            <ul>
+                <li><strong>查閱：</strong>查看我們儲存的你的資料</li>
+                <li><strong>更正：</strong>修改不正確的個人資料</li>
+                <li><strong>刪除：</strong>刪除你的帳號與所有相關資料</li>
+                <li><strong>攜帶：</strong>要求匯出你的資料</li>
+            </ul>
+            <p>你可以隨時在「設定」頁面中刪除帳號。帳號刪除後，所有資料將在 14 天內永久移除。</p>
+
+            <h2>兒童隱私</h2>
+            <p>Engage 不針對 13 歲以下兒童提供服務。若我們發現有未滿 13 歲的使用者註冊，將會刪除其帳號與資料。</p>
+
+            <h2>政策更新</h2>
+            <p>我們可能會不定期更新本隱私政策。重大變更時，我們會透過 App 內通知告知你。</p>
+
+            <div class="footer">
+                <p>如有任何隱私相關問題，請聯絡：<a href="mailto:privacy@engage-app.com">privacy@engage-app.com</a></p>
+                <p>&copy; 2026 Engage. All rights reserved.</p>
+            </div>
+        </div>
+
+        <!-- English Version (hidden by default) -->
+        <div id="en" style="display:none;">
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">Engage — Social Wellness App<br>Last updated: March 31, 2026</p>
+
+            <h2>Data Collection</h2>
+            <p>Engage collects the following data to provide core features:</p>
+            <ul>
+                <li><strong>Account data:</strong> Username, display name, bio, avatar</li>
+                <li><strong>Location data:</strong> Used to show nearby activities and pre-fill activity locations (only while in use)</li>
+                <li><strong>Camera & microphone:</strong> Used for capturing "Instant Life" photos/videos and voice messages</li>
+                <li><strong>Photo library:</strong> Used for selecting profile photos, post images, and club images</li>
+                <li><strong>Push notification token:</strong> Used for sending notifications</li>
+            </ul>
+
+            <h2>How We Use Your Data</h2>
+            <ul>
+                <li>Account data is used to create your profile so other users can find you</li>
+                <li>Location data is only used for activity search and is not continuously tracked</li>
+                <li>Media files are stored in Supabase Storage with encryption</li>
+                <li>AI summaries use Apple Intelligence and run entirely on your device</li>
+            </ul>
+
+            <h2>Third-Party Services</h2>
+            <ul>
+                <li><strong>Supabase:</strong> Backend database, authentication, and file storage</li>
+                <li><strong>Apple Push Notification Service:</strong> Push notifications</li>
+                <li><strong>Apple FoundationModels:</strong> On-device AI summaries (data never leaves your device)</li>
+            </ul>
+            <p>We do not sell or share your personal data with advertisers.</p>
+
+            <h2>Data Storage & Security</h2>
+            <ul>
+                <li>All network transfers use TLS encryption</li>
+                <li>Database access is protected by Row Level Security</li>
+                <li>Passwords are hashed — we cannot read your password</li>
+                <li>Private media files use time-limited signed URLs</li>
+            </ul>
+
+            <h2>Your Rights</h2>
+            <p>You have the right to:</p>
+            <ul>
+                <li><strong>Access:</strong> View the data we store about you</li>
+                <li><strong>Correct:</strong> Update inaccurate personal data</li>
+                <li><strong>Delete:</strong> Delete your account and all associated data</li>
+                <li><strong>Portability:</strong> Request an export of your data</li>
+            </ul>
+            <p>You can delete your account at any time from the Settings page. All data will be permanently removed within 14 days.</p>
+
+            <h2>Children's Privacy</h2>
+            <p>Engage does not provide services to children under 13. If we discover that a user under 13 has registered, we will delete their account and data.</p>
+
+            <h2>Policy Updates</h2>
+            <p>We may update this privacy policy from time to time. For significant changes, we will notify you via in-app notification.</p>
+
+            <div class="footer">
+                <p>For privacy-related questions, contact: <a href="mailto:privacy@engage-app.com">privacy@engage-app.com</a></p>
+                <p>&copy; 2026 Engage. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleLang() {
+            const zh = document.getElementById('zh');
+            const en = document.getElementById('en');
+            const link = document.querySelector('.lang-switch a');
+            if (zh.style.display === 'none') {
+                zh.style.display = 'block';
+                en.style.display = 'none';
+                link.textContent = 'English';
+            } else {
+                zh.style.display = 'none';
+                en.style.display = 'block';
+                link.textContent = '繁體中文';
+            }
+        }
+    </script>
+</body>
+</html>
